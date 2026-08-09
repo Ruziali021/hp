@@ -1,0 +1,835 @@
+<!DOCTYPE html>
+<html lang="uz">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta
+            name="viewport"
+            content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Happy Birthday Nozima ❤️</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div id="app">
+
+    <!-- =====================================================
+         MUSIC PLAYER
+    ====================================================== -->
+
+    <div id="musicPlayer" class="music-player">
+
+        <div class="music-top">
+
+            <div class="music-cover">
+                ♪
+            </div>
+
+            <div class="music-info">
+
+                <div class="music-name">
+                    Kara Sevda
+                </div>
+
+                <div class="music-status">
+                    Anlatamam — Piano Cover
+                </div>
+
+            </div>
+
+            <button
+                    id="muteButton"
+                    class="music-icon"
+            >
+                🔊
+            </button>
+
+        </div>
+
+
+        <div class="music-progress">
+
+            <span id="currentTime">
+                00:00
+            </span>
+
+            <input
+                    id="progressBar"
+                    type="range"
+                    min="0"
+                    max="100"
+                    value="0"
+            >
+
+            <span id="duration">
+                00:00
+            </span>
+
+        </div>
+
+
+        <div class="music-controls">
+
+            <button
+                    id="prevButton"
+                    class="control-button"
+            >
+                ⏮
+            </button>
+
+            <button
+                    id="playButton"
+                    class="play-button"
+            >
+                ▶
+            </button>
+
+            <button
+                    id="nextMusicButton"
+                    class="control-button"
+            >
+                ⏭
+            </button>
+
+        </div>
+
+
+        <div class="volume-line">
+
+            <span>🔈</span>
+
+            <input
+                    id="volumeBar"
+                    type="range"
+                    min="0"
+                    max="1"
+                    step="0.01"
+                    value="0.65"
+            >
+
+            <span>🔊</span>
+
+        </div>
+
+    </div>
+
+
+    <!-- =====================================================
+         MUSIC
+    ====================================================== -->
+
+    <audio
+            id="music"
+            src="./music/Kara Sevda - Anlatamam (Piano Cover).mp3"
+            loop
+            preload="auto"
+    ></audio>
+
+
+    <!-- =====================================================
+         1-SAHIFA
+    ====================================================== -->
+
+    <section
+            id="page1"
+            class="page page1 active"
+    >
+
+        <div class="intro-background"></div>
+
+        <div class="intro-overlay"></div>
+
+
+        <div class="intro-content">
+
+            <div class="intro-small">
+                Nozima...
+            </div>
+
+            <h1>
+                Senga bir kichik
+                <br>
+                syurprizim bor ❤️
+            </h1>
+
+            <p>
+                Kirishga tayyormisan?
+            </p>
+
+
+            <div class="intro-buttons">
+
+                <button
+                        id="enterButton"
+                        class="primary-button"
+                >
+                    KIRAMAN ❤️
+                </button>
+
+
+                <div
+                        id="escapeArea"
+                        class="escape-area"
+                >
+
+                    <button
+                            id="escapeButton"
+                            class="secondary-button"
+                    >
+                        KIRMAYMAN 😏
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =====================================================
+         2-SAHIFA
+    ====================================================== -->
+
+    <section
+            id="page2"
+            class="page page2"
+    >
+
+        <div class="space-bg"></div>
+
+        <div class="stars"></div>
+
+
+        <div class="floating-hearts">
+
+            <span>♥</span>
+            <span>✦</span>
+            <span>♥</span>
+            <span>✧</span>
+            <span>♥</span>
+            <span>✦</span>
+            <span>♥</span>
+
+        </div>
+
+
+        <h2 class="section-title">
+            Go‘zal Xotiralar
+        </h2>
+
+
+        <div class="memory-grid">
+
+
+            <div
+                    class="memory-card card-a"
+                    data-image="./photos/001.jpg"
+            >
+
+                <img
+                        src="./photos/001.jpg"
+                        alt="Xotira 1"
+                >
+
+                <div>
+                    Beg‘ubor Tabassum
+                </div>
+
+                <span>✨</span>
+
+            </div>
+
+
+            <div
+                    class="memory-card card-b"
+                    data-image="./photos/002.jpg"
+            >
+
+                <img
+                        src="./photos/002.jpg"
+                        alt="Xotira 2"
+                >
+
+                <div>
+                    Nurli Ko‘zlar ❤️
+                </div>
+
+                <span>❤️</span>
+
+            </div>
+
+
+            <div
+                    class="memory-card card-c"
+                    data-image="./photos/003.jpg"
+            >
+
+                <img
+                        src="./photos/003.jpg"
+                        alt="Xotira 3"
+                >
+
+                <div>
+                    Unutilmas Lahzalar
+                </div>
+
+                <span>🌹</span>
+
+            </div>
+
+
+            <div
+                    class="memory-card card-d"
+                    data-image="./photos/004.jpg"
+            >
+
+                <img
+                        src="./photos/004.jpg"
+                        alt="Xotira 4"
+                >
+
+                <div>
+                    Samimiy Quvonch
+                </div>
+
+                <span>🌟</span>
+
+            </div>
+
+        </div>
+
+
+        <button
+                class="next-page-button"
+                data-next="page3"
+        >
+            KEYINGI SAHIFA
+            <b>→</b>
+        </button>
+
+    </section>
+
+
+    <!-- =====================================================
+         3-SAHIFA
+    ====================================================== -->
+
+    <section
+            id="page3"
+            class="page page3"
+    >
+
+        <div class="letter-background"></div>
+
+        <div class="stars"></div>
+
+
+        <h2 class="section-title">
+            Maxsus Dil Izhori
+        </h2>
+
+
+        <div
+                id="envelope"
+                class="envelope"
+        >
+
+            <div class="envelope-back"></div>
+
+            <div class="envelope-paper"></div>
+
+            <div class="envelope-front"></div>
+
+            <div class="envelope-flap"></div>
+
+
+            <button
+                    id="heartButton"
+                    class="envelope-heart"
+            >
+                ❤️
+            </button>
+
+        </div>
+
+
+        <div
+                id="heartHint"
+                class="heart-hint"
+        >
+            Yurakchani bosing ❤️
+        </div>
+
+
+        <div
+                id="heartExplosion"
+                class="heart-explosion"
+        >
+
+            <span>❤️</span>
+            <span>💗</span>
+            <span>💕</span>
+            <span>💖</span>
+            <span>❤️</span>
+            <span>💞</span>
+            <span>💗</span>
+            <span>❤️</span>
+            <span>💓</span>
+            <span>❤️</span>
+
+        </div>
+
+
+        <div
+                id="dramaticLetter"
+                class="dramatic-letter"
+        >
+
+            <div class="letter-top">
+
+                <span>♥</span>
+
+                <div></div>
+
+                <span>♥</span>
+
+            </div>
+
+
+            <div class="letter-paper-content">
+
+                <div
+                        id="letterTyping"
+                        class="letter-typing"
+                ></div>
+
+                <span
+                        id="typingCursor"
+                        class="typing-cursor"
+                ></span>
+
+            </div>
+
+
+            <div class="feather">
+                🪶
+            </div>
+
+
+            <div class="letter-bottom">
+                ❤️ Nozima ❤️
+            </div>
+
+        </div>
+
+
+        <button
+                class="next-page-button letter-next"
+                data-next="page4"
+        >
+            KEYINGI SAHIFA
+            <b>→</b>
+        </button>
+
+    </section>
+
+
+    <!-- =====================================================
+         4-SAHIFA
+    ====================================================== -->
+
+    <section
+            id="page4"
+            class="page page4"
+    >
+
+        <div class="reason-bg"></div>
+
+        <div class="stars"></div>
+
+
+        <div class="reason-container">
+
+            <div class="reason-label">
+                SENI NEGA SEVAMAN?
+            </div>
+
+
+            <h2>
+                Sevishimning
+                <span>
+                    20 ta sababi
+                </span>
+            </h2>
+
+
+            <div
+                    id="reasonNumber"
+                    class="reason-number"
+            >
+                01
+            </div>
+
+
+            <div
+                    id="reasonText"
+                    class="reason-text"
+            >
+                Chunki sening tabassuming
+                oddiy kunimni ham
+                chiroyli qiladi.
+            </div>
+
+
+            <div class="reason-progress">
+
+                <div
+                        id="reasonProgress"
+                ></div>
+
+            </div>
+
+
+            <div
+                    id="reasonCounter"
+                    class="reason-counter"
+            >
+                1 / 20
+            </div>
+
+        </div>
+
+
+        <button
+                class="next-page-button"
+                data-next="page5"
+        >
+            KEYINGI SAHIFA
+            <b>→</b>
+        </button>
+
+    </section>
+
+
+    <!-- =====================================================
+         5-SAHIFA — 15 RASM
+    ====================================================== -->
+
+    <section
+            id="page5"
+            class="page page5"
+    >
+
+        <div class="gallery-bg"></div>
+
+        <div class="stars"></div>
+
+
+        <h2 class="gallery-title">
+            Bizning go‘zal lahzalarimiz
+        </h2>
+
+
+        <p class="gallery-subtitle">
+            Bu yerda hali aytilmagan
+            15 ta xotira bor... ❤️
+        </p>
+
+
+        <div class="gallery-grid">
+
+
+            <div class="gallery-item">
+                <img src="./photos/01.jpg" alt="01">
+                <span>01</span>
+            </div>
+
+            <div class="gallery-item">
+                <video
+                        src="./videos/video1.mp4"
+                        muted
+                        playsinline
+                        preload="metadata"
+                ></video>
+
+                <span>02</span>
+            </div>
+
+
+
+
+            <div class="gallery-item">
+                <img src="./photos/03.jpg" alt="03">
+                <span>03</span>
+            </div>
+
+
+
+
+            <div class="gallery-item">
+                <video
+                        src="./videos/video3.mp4"
+                        muted
+                        playsinline
+                        preload="metadata"
+                ></video>
+
+                <span>04</span>
+            </div>
+
+
+
+            <div class="gallery-item">
+                <video
+                        src="./videos/video11.mp4"
+                        muted
+                        playsinline
+                        preload="metadata"
+                ></video>
+
+                <span>06</span>
+            </div>
+
+
+
+
+            <div class="gallery-item">
+                <video
+                        src="./videos/video4.mp4"
+                        muted
+                        playsinline
+                        preload="metadata"
+                ></video>
+
+                <span>06</span>
+            </div>
+
+
+            <div class="gallery-item">
+                <img src="./photos/07.jpg" alt="07">
+                <span>07</span>
+            </div>
+
+
+
+            <div class="gallery-item">
+                <video
+                        src="./videos/video2.mp4"
+                        muted
+                        playsinline
+                        preload="metadata"
+                ></video>
+
+                <span>08</span>
+            </div>
+
+
+
+            <div class="gallery-item">
+                <img src="./photos/09.jpg" alt="09">
+                <span>09</span>
+            </div>
+
+
+            <div class="gallery-item">
+                <video
+                        src="./videos/video7.mp4"
+                        muted
+                        playsinline
+                        preload="metadata"
+                ></video>
+
+                <span>10</span>
+            </div>
+
+
+            <div class="gallery-item">
+                <video
+                        src="./videos/video12.mp4"
+                        muted
+                        playsinline
+                        preload="metadata"
+                ></video>
+
+                <span>11</span>
+            </div>
+
+
+            <div class="gallery-item">
+                <video
+                        src="./videos/video8.mp4"
+                        muted
+                        playsinline
+                        preload="metadata"
+                ></video>
+
+                <span>12</span>
+            </div>
+
+
+            <div class="gallery-item">
+                <video
+                        src="./videos/video9.mp4"
+                        muted
+                        playsinline
+                        preload="metadata"
+                ></video>
+
+                <span>14</span>
+            </div>
+
+            <div class="gallery-item">
+                <video
+                        src="./videos/video6.mp4"
+                        muted
+                        playsinline
+                        preload="metadata"
+                ></video>
+
+                <span>14</span>
+            </div>
+
+
+            <div class="gallery-item">
+                <video
+                        src="./videos/video10.mp4"
+                        muted
+                        playsinline
+                        preload="metadata"
+                ></video>
+
+                <span>15</span>
+
+
+        </div>
+
+
+
+
+        <button
+                class="next-page-button"
+                data-next="page6"
+        >
+            YAKUNIY SAHIFA
+            <b>→</b>
+        </button>
+
+    </section>
+
+
+    <!-- =====================================================
+         6-SAHIFA
+    ====================================================== -->
+
+    <section
+            id="page6"
+            class="page page6"
+    >
+
+        <div class="final-bg"></div>
+
+        <div class="stars"></div>
+
+
+        <div class="final-content">
+
+            <div class="final-small">
+                VA NIHОYAT...
+            </div>
+
+
+            <h2>
+                Happy Birthday
+                <span>Nozima</span>
+            </h2>
+
+
+            <div
+                    id="finalHeart"
+                    class="final-heart"
+            >
+                ❤️
+            </div>
+
+
+            <p class="final-message">
+
+                Har bir tabassuming
+                umr bo‘yi yo‘qolmasin.
+
+                <br><br>
+
+                Mening eng go‘zal tilagim —
+                sen doim baxtli bo‘lishing.
+
+                <br><br>
+
+                Yangi yoshing muborak bo‘lsin,
+                azizim Nozima. ❤️
+
+            </p>
+
+
+            <div class="final-line">
+                ───────── ❤️ ─────────
+            </div>
+
+
+            <button
+                    id="restartButton"
+                    class="restart-button"
+            >
+                BOSHIDAN KO‘RISH
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- =====================================================
+         GLOBAL IMAGE MODAL
+
+         MUHIM:
+         Bu barcha page'lardan TASHQARIDA.
+         Shuning uchun 5-sahifada ham ishlaydi.
+    ====================================================== -->
+
+    <div
+            id="imageModal"
+            class="image-modal"
+    >
+
+        <button
+                id="closeImage"
+                class="close-image"
+                type="button"
+        >
+            ×
+        </button>
+
+
+        <img
+                id="modalImage"
+                src=""
+                alt="Katta rasm"
+        >
+
+    </div>
+
+
+</div>
+
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
